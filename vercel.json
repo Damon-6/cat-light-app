@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "name": "cat-light-app",
+  "public": true,
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=*, microphone=*"
+        },
+        {
+          "key": "Feature-Policy",
+          "value": "camera 'self'; microphone 'self'"
+        }
+      ]
+    }
+  ]
+}

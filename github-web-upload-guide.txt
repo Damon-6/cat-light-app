@@ -1,0 +1,29 @@
+# 第二步详细操作 - 网页上传方式
+
+## 步骤1：准备文件
+选择以下文件准备上传：
+- index.html
+- script.js
+- package.json
+- vercel.json
+- .gitignore
+- README.md
+- src/ 文件夹（整个文件夹）
+- .github/ 文件夹（整个文件夹）
+- cloudfunctions/ 文件夹（整个文件夹）
+
+## 步骤2：网页上传
+1. 在您创建的GitHub仓库页面
+2. 点击 "uploading an existing file" 链接
+3. 将上述文件拖拽到上传区域
+4. 或点击 "choose your files" 选择文件
+
+## 步骤3：提交上传
+1. 在页面底部填写提交信息：
+   - Commit message: "小猫补光灯项目 - 初始版本"
+2. 点击 "Commit changes" 绿色按钮
+
+## 注意事项
+- 确保上传所有必要文件
+- 保持文件夹结构不变
+- 上传完成后会自动触发部署

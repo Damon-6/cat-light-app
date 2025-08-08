@@ -1,0 +1,154 @@
+.light-app {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: background-color 0.3s ease;
+  overflow: hidden;
+}
+
+.center-logo {
+  text-align: center;
+  color: rgba(0, 0, 0, 0.7);
+  margin-bottom: 2rem;
+  user-select: none;
+}
+
+.center-logo h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.center-logo p {
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+.controls-panel {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  color: white;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  z-index: 100;
+  padding: 0.5rem;
+}
+
+.controls-panel.collapsed {
+  height: 100px;
+}
+
+.controls-panel.expanded {
+  height: 280px;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 24px;
+  cursor: pointer;
+}
+
+.color-selector {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 1rem 0;
+  flex-wrap: wrap;
+}
+
+.color-button {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.color-button:hover {
+  transform: scale(1.1);
+}
+
+.color-button.active {
+  border-color: white;
+  transform: scale(1.1);
+}
+
+.expanded-controls {
+  padding: 0 1rem 1rem;
+  animation: fadeIn 0.3s ease;
+}
+
+.control-group {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.control-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.brightness-slider,
+.saturation-slider {
+  width: 100%;
+}
+
+.value-display {
+  font-size: 0.8rem;
+  text-align: right;
+  opacity: 0.8;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 响应式设计 */
+@media (min-width: 768px) {
+  .controls-panel {
+    width: 400px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+@media (min-width: 1024px) {
+  .center-logo h1 {
+    font-size: 3rem;
+  }
+  
+  .center-logo p {
+    font-size: 1.2rem;
+  }
+}

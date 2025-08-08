@@ -1,0 +1,19 @@
+{
+  "name": "cat-light-app",
+  "version": "1.0.0",
+  "description": "小猫补光灯 - 网页版补光灯应用",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Building for GitHub Pages...' && mkdir -p dist && cp index.html dist/ && cp script.js dist/ && cp -r src dist/ && cp -r cloudfunctions dist/ && echo 'Build complete!'",
+    "dev": "echo 'Development server not configured for static files'",
+    "preview": "echo 'Preview not configured for static files'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/你的用户名/cat-light-app.git"
+  },
+  "keywords": ["camera", "light", "photo", "web-app", "github-pages"],
+  "author": "Your Name",
+  "license": "MIT",
+  "homepage": "https://你的用户名.github.io/cat-light-app"
+}
